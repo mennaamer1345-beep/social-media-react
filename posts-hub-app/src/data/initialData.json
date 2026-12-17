@@ -1,0 +1,66 @@
+{
+  "users": [
+    {
+      "id": "u-1",
+      "name": "منة الله",
+      "username": "menna",
+      "email": "menna@example.com",
+      "password": "123456",
+      "bio": "مهتمة بتطوير الويب بـ React ومشاركة التجارب والمنشورات اليومية.",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80"
+    },
+    {
+      "id": "u-2",
+      "name": "سالم أحمد",
+      "username": "salem",
+      "email": "salem@example.com",
+      "password": "password123",
+      "bio": "مصور فوتوغرافي وكاتب محتوى تقني وبصري.",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80"
+    }
+  ],
+  "posts": [
+    {
+      "id": "p-1",
+      "userId": "u-2",
+      "authorName": "سالم أحمد",
+      "authorAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
+      "title": "أفضل تجربة لتنظيم مشاريع React على Vite",
+      "content": "تقسيم المشروع إلى صفحات ومكونات واضحة مع إدارة حالة مركزية يسهل إضافة الميزات وتعديلها بدون تعقيد. جربوا فصل البيانات والمنطق عن واجهة العرض من البداية.",
+      "category": "تطوير الويب",
+      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1000&q=80",
+      "createdAt": "16 ديسمبر 2026"
+    },
+    {
+      "id": "p-2",
+      "userId": "u-1",
+      "authorName": "منة الله",
+      "authorAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80",
+      "title": "ملاحظاتي في بناء واجهات داكنة متجاوبة",
+      "content": "الاعتماد على تباين واضح بين الخلفية الداكنة واللون البرتقالي مع خطوط عربية واضحة يجعل القراءة مريحة على الشاشات الكبيرة والموبايل.",
+      "category": "تصميم واجهات",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1000&q=80",
+      "createdAt": "15 ديسمبر 2026"
+    }
+  ],
+  "comments": [
+    {
+      "id": "c-1",
+      "postId": "p-1",
+      "userId": "u-1",
+      "authorName": "منة الله",
+      "authorAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80",
+      "text": "فعلاً تنظيم المجلدات بيوفر وقت كبير جداً لما المشروع يكبر.",
+      "createdAt": "16 ديسمبر 2026"
+    },
+    {
+      "id": "c-2",
+      "postId": "p-1",
+      "userId": "u-2",
+      "authorName": "سالم أحمد",
+      "authorAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
+      "text": "أهلاً بكِ! يسعدني مشاركة المزيد من التجارب العملية.",
+      "createdAt": "16 ديسمبر 2026"
+    }
+  ]
+}

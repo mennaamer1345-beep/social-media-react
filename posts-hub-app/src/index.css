@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Cairo', sans-serif;
+    background-color: #0f0f0f;
+    color: #ffffff;
+  }
+}
+
+.hero-grid-bg {
+  background-color: #111111;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.hero-radial-glow {
+  background: radial-gradient(circle at 50% 45%, rgba(249, 115, 22, 0.14) 0%, rgba(17, 17, 17, 0) 65%);
+}
